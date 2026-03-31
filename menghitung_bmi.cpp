@@ -20,10 +20,14 @@ string KondisiBMI(float bmi){
 
 int main(){
     float berat, tinggi, bmi;
+     string nama;
 
     cout << "=========================" << endl;
     cout << "Selamat Datang Mahasiswa Kelas E 2026!" << endl;
     cout << "=========================" << endl;
+
+    cout << "Masukkan nama = ";     
+    cin >> nama;
 
     cout << "Masukkan berat badan (kg) = ";
     cin >> berat;
@@ -33,6 +37,7 @@ int main(){
     bmi = HitungBMI(berat, tinggi);
 
     cout << "=========================" << endl;
+    cout << "Nama         : " << nama << endl; 
     cout << "Berat Badan  : " << berat << " kg" << endl;
     cout << "Tinggi Badan : " << tinggi << " m" << endl;
     cout << "BMI          : " << bmi << endl;
