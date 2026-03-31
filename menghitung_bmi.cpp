@@ -22,7 +22,7 @@ int main(){
     float berat, tinggi, bmi;
 
     cout << "=========================" << endl;
-    cout << "Selamat Datang Mahasiswa Kelas A 2025!" << endl;
+    cout << "Selamat Datang Mahasiswa Kelas E 2026!" << endl;
     cout << "=========================" << endl;
 
     cout << "Masukkan berat badan (kg) = ";
